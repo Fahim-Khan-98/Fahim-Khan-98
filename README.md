@@ -134,7 +134,7 @@ I'm seeking opportunities as a:
 
 📧 **Email:** [fahimjapan1285@gmail.com](mailto:fahimjapan1285@gmail.com)
 
-💼 **LinkedIn:** *(Add your LinkedIn URL here)*
+💼 **LinkedIn:** (https://www.linkedin.com/in/abdullah-al-fahim-26aa6a265/)
 
 🐙 **GitHub:** https://github.com/Fahim-Khan-98
 
